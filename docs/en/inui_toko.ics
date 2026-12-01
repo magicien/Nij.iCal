@@ -1047,7 +1047,7 @@ TRANSP:TRANSPARENT
 SUMMARY:Inui Toko 2nd Solo Live "Restart"
 LOCATION:Tokyo Garden Theater
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Tokyo Garden Theater":geo:35.637767,139.792083
-DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/inui_restart/\n\nNon-Nijisanji guest: Hoshimachi Suisei\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #戌亥とこ_2ndライブ\nhttps://x.com/search?q=%E6%88%8C%E4%BA%A5%E3%81%A8%E3%81%93_2nd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Oct 7, 2026, 12:00 until Nov 18, 2026, 23:59)\nhttps://eplus.jp/inuitoko/sp/\n\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/inui_restart/\n\nNon-Nijisanji guest: Hoshimachi Suisei\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #戌亥とこ_2ndライブ\nhttps://x.com/search?q=%E6%88%8C%E4%BA%A5%E3%81%A8%E3%81%93_2nd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Oct 7, 2026, 12:00 until Nov 18, 2026, 23:59)\nhttps://eplus.jp/inuitoko/sp/\n\nGeneral fan club pre-sale lottery (from Dec 1, 2026, 12:00 until Dec 20, 2026, 23:59)\nhttps://eplus.jp/inuitoko/fc/\n\ne+ pre-sale lottery (from Jan 14, 2027, 12:00 until Jan 31, 2027, 23:59)\nhttps://eplus.jp/inuitoko/\n\nGeneral sale (first come, first served) (from Feb 13, 2027, 12:00)\nhttps://eplus.jp/inuitoko/\n\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
 URL:https://www.nijisanji.jp/events/inui_restart/
 END:VEVENT
 BEGIN:VEVENT
@@ -1069,6 +1069,56 @@ TRANSP:TRANSPARENT
 SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": Serial code pre-sale lottery ends
 DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/sp/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
 URL:https://eplus.jp/inuitoko/sp/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4e6d61-3826-4a94-84c4-b15d20f37b91
+DTSTAMP:20261201T075012Z
+DTSTART:20261201T030000Z
+DTEND:20261201T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": General fan club pre-sale lottery starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/fc/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+URL:https://eplus.jp/inuitoko/fc/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4e6d61-3826-4a94-84c4-b15d20f37b92
+DTSTAMP:20261201T075012Z
+DTSTART:20261220T145900Z
+DTEND:20261220T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": General fan club pre-sale lottery ends
+DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/fc/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+URL:https://eplus.jp/inuitoko/fc/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b057324-8e82-4e4c-ba02-fa6b2e3f1f21
+DTSTAMP:20261201T075012Z
+DTSTART:20270114T030000Z
+DTEND:20270114T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": e+ pre-sale lottery starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+URL:https://eplus.jp/inuitoko/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b057324-8e82-4e4c-ba02-fa6b2e3f1f22
+DTSTAMP:20261201T075012Z
+DTSTART:20270131T145900Z
+DTEND:20270131T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": e+ pre-sale lottery ends
+DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+URL:https://eplus.jp/inuitoko/
+END:VEVENT
+BEGIN:VEVENT
+UID:5609b3bb-5a44-4e0d-becb-0e26fbd9efc1
+DTSTAMP:20261201T075013Z
+DTSTART:20270213T030000Z
+DTEND:20270213T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Inui Toko 2nd Solo Live "Restart": General sale (first come, first served) starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/\n\nEvent:\nhttps://www.nijisanji.jp/events/inui_restart/\n\n\n==========\n【Inui Toko】\nYouTube: https://www.youtube.com/channel/UCXRlIK3Cw_TJIQC5kSJJQMg\nX: https://x.com/inui_toko\n\n【Inami Rai】\nYouTube: https://www.youtube.com/@InamiRai\nX: https://x.com/rai_173\n\n【Fura Kanato】\nYouTube: https://www.youtube.com/channel/UCC7rRD6P7RQcx0hKv9RQP4w\nX: https://x.com/KNTFR2434\n\n【Kuramochi Meruto】\nYouTube: https://www.youtube.com/channel/UCiA-trSZfB0i92V_-dyDqBw\nX: https://x.com/k_meruto\n\n
+URL:https://eplus.jp/inuitoko/
 END:VEVENT
 BEGIN:VEVENT
 UID:87a7e5bc-2707-47cb-9060-771f7a012019
