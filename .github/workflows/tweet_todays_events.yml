@@ -12,10 +12,24 @@ on:
           - both
           - japanese
           - english
+      force:
+        description: 'Tweet even if a successful run already exists today (JST)'
+        required: false
+        default: false
+        type: boolean
   schedule:
     # 4:17 JST に起動し、ジョブ内で 7:00 JST まで待機する
     # (schedule は 2〜4 時間程度遅延することがあるため早めに起動する)
     - cron: '17 19 * * *'
+
+# 同時に複数のランが走って二重ツイートしないよう直列化する
+concurrency:
+  group: tweet-todays-events
+  cancel-in-progress: false
+
+permissions:
+  actions: read
+  contents: read
 
 jobs:
   tweet-todays-events:
@@ -31,13 +45,39 @@ jobs:
             sleep $((target - now))
           fi
 
+      # 今日 (JST) すでに成功したランがあればツイートしない
+      # (遅延した schedule ランと手動実行による二重ツイートを防ぐ)
+      - name: Check if already tweeted today
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          if [ "$FORCE" = "true" ]; then
+            echo "Force mode: skipping duplicate check"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          since=$(date -u -d "$(TZ=JST-9 date +%Y-%m-%d) 00:00 +0900" +%Y-%m-%dT%H:%M:%SZ)
+          count=$(gh api "repos/${{ github.repository }}/actions/workflows/tweet_todays_events.yml/runs?status=success&created=>=${since}&per_page=100" \
+            --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length')
+          if [ "$count" -gt 0 ]; then
+            echo "::notice::Already tweeted today (JST, since ${since}); skipping"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout
+        if: steps.check.outputs.skip != 'true'
         uses: actions/checkout@v7
 
       - name: Set up Python and Poetry
+        if: steps.check.outputs.skip != 'true'
         uses: ./.github/actions/setup_python
 
       - name: Tweet events
+        if: steps.check.outputs.skip != 'true'
         env:
           TWEET_LANGUAGE: ${{ github.event.inputs.language || 'both' }}
           JA_BEARER_TOKEN: ${{ secrets.JA_BEARER_TOKEN }}
