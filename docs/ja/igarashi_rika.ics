@@ -919,28 +919,48 @@ TRANSP:TRANSPARENT
 SUMMARY:にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Prism Stage
 LOCATION:インテックス大阪
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="インテックス大阪":geo:34.637692,135.419412
-DESCRIPTION:特設サイト\nhttps://www.nijisanji.jp/events/nijikimi/\n\nオンラインチケット購入ページ\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nグッズページ\nhttps://shop.nijisanji.jp/TAG_1031\n\n直前放送＆同時視聴（MC：卯月コウ / アンジュ・カトリーナ / 千凛あゆむ、レポーター：百花繚乱）\nhttps://live.nicovideo.jp/watch/lv351752436\nhttps://youtube.com/live/I8NbyJw3U8I\n\n無料パート\nhttps://youtube.com/live/6LYdENs5vJo\n\nオンライン視聴ページ\nhttps://live.nicovideo.jp/watch/lv351674529\n\n\nハッシュタグ：#にじきみ\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%8D%E3%81%BF\n\n==========\nチケット情報：\n\nオンライン視聴チケット販売 (2026/11/19 17:00〜2027/1/5 23:59)\n\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+DESCRIPTION:特設サイト\nhttps://www.nijisanji.jp/events/nijikimi/\n\nオンラインチケット購入ページ\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nグッズページ\nhttps://shop.nijisanji.jp/TAG_1031\n\n直前放送＆同時視聴（MC：卯月コウ / アンジュ・カトリーナ / 千凛あゆむ、レポーター：百花繚乱）\nhttps://live.nicovideo.jp/watch/lv351752436\nhttps://youtube.com/live/I8NbyJw3U8I\n\n無料パート\nhttps://youtube.com/live/6LYdENs5vJo\n\nオンライン視聴ページ\nhttps://live.nicovideo.jp/watch/lv351674529\n\n\nハッシュタグ：#にじきみ\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%8D%E3%81%BF\n\n==========\nチケット情報：\n\nリセール (2026/12/7 12:00〜2026/12/18 11:59)\nhttps://trade.tixplus.jp/artists/tour/15801\n\nオンライン視聴チケット販売 (2026/11/19 17:00〜2027/1/5 23:59)\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
 URL:https://www.nijisanji.jp/events/nijikimi/
 END:VEVENT
 BEGIN:VEVENT
+UID:432577cf-61cb-42b9-8dbd-b1c0565f76d1
+DTSTAMP:20261207T052933Z
+DTSTART:20261207T030000Z
+DTEND:20261207T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Prism Stage: リセール 開始
+DESCRIPTION:チケット:\nhttps://trade.tixplus.jp/artists/tour/15801\n\nイベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://trade.tixplus.jp/artists/tour/15801
+END:VEVENT
+BEGIN:VEVENT
+UID:432577cf-61cb-42b9-8dbd-b1c0565f76d2
+DTSTAMP:20261207T052933Z
+DTSTART:20261218T025900Z
+DTEND:20261218T032900Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Prism Stage: リセール 終了
+DESCRIPTION:チケット:\nhttps://trade.tixplus.jp/artists/tour/15801\n\nイベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://trade.tixplus.jp/artists/tour/15801
+END:VEVENT
+BEGIN:VEVENT
 UID:40a09292-9209-4f05-8516-e809d45c8781
-DTSTAMP:20261121T130414Z
+DTSTAMP:20261207T053007Z
 DTSTART:20261119T080000Z
 DTEND:20261119T083000Z
 TRANSP:TRANSPARENT
 SUMMARY:[チケット]にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Prism Stage: オンライン視聴チケット販売 開始
-DESCRIPTION:イベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
-URL:https://www.nijisanji.jp/events/nijikimi/
+DESCRIPTION:チケット:\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nイベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://dwango-ticket.jp/project/AiWUI8Ggxg
 END:VEVENT
 BEGIN:VEVENT
 UID:40a09292-9209-4f05-8516-e809d45c8782
-DTSTAMP:20261121T130414Z
+DTSTAMP:20261207T053007Z
 DTSTART:20270105T145900Z
 DTEND:20270105T152900Z
 TRANSP:TRANSPARENT
 SUMMARY:[チケット]にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Prism Stage: オンライン視聴チケット販売 終了
-DESCRIPTION:イベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
-URL:https://www.nijisanji.jp/events/nijikimi/
+DESCRIPTION:チケット:\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nイベント:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【リゼ・ヘルエスタ】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【鈴原るる】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【天宮こころ】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【五十嵐梨花】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【司賀りこ】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【雲母たまこ】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【早乙女ベリー】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【七瀬すず菜】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://dwango-ticket.jp/project/AiWUI8Ggxg
 END:VEVENT
 BEGIN:VEVENT
 UID:0df0b7df-f95e-41c0-97ca-da2c09012023

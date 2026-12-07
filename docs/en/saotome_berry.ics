@@ -681,28 +681,48 @@ TRANSP:TRANSPARENT
 SUMMARY:Nijisanji Girls Idol Festival Prism Stage
 LOCATION:INTEX Osaka
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="INTEX Osaka":geo:34.637692,135.419412
-DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/nijikimi/\n\nOnline Viewing Tickets\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nMerch page\nhttps://shop.nijisanji.jp/TAG_1031\n\nVenue Report & Watch-Along (MC: Uzuki Kou, Ange Katrina, Senri Ayumu, Reporter: Hyakka Ryouran)\nhttps://live.nicovideo.jp/watch/lv351752436\nhttps://youtube.com/live/I8NbyJw3U8I\n\nFree Part\nhttps://youtube.com/live/6LYdENs5vJo\n\nniconico Live\nhttps://live.nicovideo.jp/watch/lv351674529\n\n\nHashtag: #にじきみ\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%8D%E3%81%BF\n\n==========\nTicket Info:\n\nOnline viewing ticket sales (from Nov 19, 2026, 17:00 until Jan 5, 2027, 23:59)\n\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/nijikimi/\n\nOnline Viewing Tickets\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nMerch page\nhttps://shop.nijisanji.jp/TAG_1031\n\nVenue Report & Watch-Along (MC: Uzuki Kou, Ange Katrina, Senri Ayumu, Reporter: Hyakka Ryouran)\nhttps://live.nicovideo.jp/watch/lv351752436\nhttps://youtube.com/live/I8NbyJw3U8I\n\nFree Part\nhttps://youtube.com/live/6LYdENs5vJo\n\nniconico Live\nhttps://live.nicovideo.jp/watch/lv351674529\n\n\nHashtag: #にじきみ\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%8D%E3%81%BF\n\n==========\nTicket Info:\n\nLive viewing resale (from Dec 7, 2026, 12:00 until Dec 18, 2026, 11:59)\nhttps://trade.tixplus.jp/artists/tour/15801\n\nOnline viewing ticket sales (from Nov 19, 2026, 17:00 until Jan 5, 2027, 23:59)\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
 URL:https://www.nijisanji.jp/events/nijikimi/
 END:VEVENT
 BEGIN:VEVENT
+UID:432577cf-61cb-42b9-8dbd-b1c0565f76d1
+DTSTAMP:20261207T052933Z
+DTSTART:20261207T030000Z
+DTEND:20261207T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Nijisanji Girls Idol Festival Prism Stage: Live viewing resale starts
+DESCRIPTION:Ticket:\nhttps://trade.tixplus.jp/artists/tour/15801\n\nEvent:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://trade.tixplus.jp/artists/tour/15801
+END:VEVENT
+BEGIN:VEVENT
+UID:432577cf-61cb-42b9-8dbd-b1c0565f76d2
+DTSTAMP:20261207T052933Z
+DTSTART:20261218T025900Z
+DTEND:20261218T032900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]Nijisanji Girls Idol Festival Prism Stage: Live viewing resale ends
+DESCRIPTION:Ticket:\nhttps://trade.tixplus.jp/artists/tour/15801\n\nEvent:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://trade.tixplus.jp/artists/tour/15801
+END:VEVENT
+BEGIN:VEVENT
 UID:40a09292-9209-4f05-8516-e809d45c8781
-DTSTAMP:20261121T130414Z
+DTSTAMP:20261207T053007Z
 DTSTART:20261119T080000Z
 DTEND:20261119T083000Z
 TRANSP:TRANSPARENT
 SUMMARY:[Ticket]Nijisanji Girls Idol Festival Prism Stage: Online viewing ticket sales starts
-DESCRIPTION:Event:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
-URL:https://www.nijisanji.jp/events/nijikimi/
+DESCRIPTION:Ticket:\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nEvent:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://dwango-ticket.jp/project/AiWUI8Ggxg
 END:VEVENT
 BEGIN:VEVENT
 UID:40a09292-9209-4f05-8516-e809d45c8782
-DTSTAMP:20261121T130414Z
+DTSTAMP:20261207T053007Z
 DTSTART:20270105T145900Z
 DTEND:20270105T152900Z
 TRANSP:TRANSPARENT
 SUMMARY:[Ticket]Nijisanji Girls Idol Festival Prism Stage: Online viewing ticket sales ends
-DESCRIPTION:Event:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
-URL:https://www.nijisanji.jp/events/nijikimi/
+DESCRIPTION:Ticket:\nhttps://dwango-ticket.jp/project/AiWUI8Ggxg\n\nEvent:\nhttps://www.nijisanji.jp/events/nijikimi/\n\n\n==========\n【Lize Helesta】\nYouTube: https://www.youtube.com/channel/UCZ1xuCK1kNmn5RzPYIZop3w\nX: https://x.com/Lize_Helesta\n\n【Suzuhara LuLu】\nYouTube: https://www.youtube.com/channel/UC_a1ZYZ8ZTXpjg9xUY9sj8w\nX: https://x.com/lulu_suzuhara\n\n【Amamiya Kokoro】\nYouTube: https://www.youtube.com/channel/UCkIimWZ9gBJRamKF0rmPU8w\nX: https://x.com/amamiya_kokoro\n\n【Igarashi Rika】\nYouTube: https://www.youtube.com/channel/UCu-rV2gPtJ-CsGxe71z_BrQ\nX: https://x.com/1garashi_Rika\n\n【Shiga Riko】\nYouTube: https://www.youtube.com/@ShigaRiko\nX: https://x.com/Shigariko_\n\n【Kirara Tamako】\nYouTube: https://www.youtube.com/@KiraraTamako\nX: https://x.com/kirara_tamako\n\n【Saotome Berry】\nYouTube: https://www.youtube.com/@Saotomeberry\nX: https://x.com/Saotome_Berry\n\n【Nanase Suzuna】\nYouTube: https://www.youtube.com/@NanaseSuzuna\nX: https://x.com/Suzuna_Nanase\n\n
+URL:https://dwango-ticket.jp/project/AiWUI8Ggxg
 END:VEVENT
 BEGIN:VEVENT
 UID:5af17888-1510-4deb-ae3d-1660fe012025
