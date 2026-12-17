@@ -8641,7 +8641,7 @@ URL:https://eplus.jp/inuitoko/
 END:VEVENT
 BEGIN:VEVENT
 UID:db116444-e60f-42f3-aa78-3e0632988dd7
-DTSTAMP:20260915T172341Z
+DTSTAMP:20261217T122050Z
 DTSTART:20270429T030000Z
 DTEND:20270429T040000Z
 TRANSP:TRANSPARENT
@@ -8751,5 +8751,87 @@ TRANSP:TRANSPARENT
 SUMMARY:[Ticket]ChroNoiR 2nd Live "Twin King's Gambit": General sale (first come, first served) starts
 DESCRIPTION:Ticket:\nhttps://eplus.jp/chronoir_2ndlive/\n\nEvent:\nhttps://www.nijisanji.jp/events/chronoir_2ndlive/\n\n\n==========\n【Kanae】\nYouTube: https://www.youtube.com/channel/UCspv01oxUFf_MTSipURRhkA\nX: https://x.com/kanae_2434\n\n【Kuzuha】\nYouTube: https://www.youtube.com/channel/UCSFCh5NL4qXrAy9u-u2lX3g\nX: https://x.com/vamp_kuzu\n\n
 URL:https://eplus.jp/chronoir_2ndlive/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c6e0413-7dba-4a4b-88de-f5774ce4155d
+DTSTAMP:20261217T122020Z
+DTSTART:20270516T090000Z
+DTEND:20270516T110000Z
+TRANSP:TRANSPARENT
+SUMMARY:ROF-MAO 3rd LIVE - TRI Λll IN
+LOCATION:GMO ARENA saitama
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="GMO ARENA saitama":geo:35.894874,139.630854
+DESCRIPTION:Special Site\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #ROFMAO_3rdライブ\nhttps://x.com/search?q=ROFMAO_3rd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Mar 17, 2027, 12:00 until Mar 31, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/sp/\n\nFan club pre-sale lottery (from Apr 5, 2027, 12:00 until Apr 14, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/fc/\n\ne+ pre-sale lottery (from Apr 19, 2027, 12:00 until Apr 25, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/\n\nGeneral sale (first come, first served) (from May 8, 2027, 12:00)\nhttps://eplus.jp/rof-mao_3rdlive/\n\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://www.nijisanji.jp/events/rof-mao_3rdlive/
+END:VEVENT
+BEGIN:VEVENT
+UID:84354a37-6e42-44f9-9657-f620a520bcc1
+DTSTAMP:20261217T122344Z
+DTSTART:20270317T030000Z
+DTEND:20270317T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: Serial code pre-sale lottery starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/sp/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/sp/
+END:VEVENT
+BEGIN:VEVENT
+UID:84354a37-6e42-44f9-9657-f620a520bcc2
+DTSTAMP:20261217T122344Z
+DTSTART:20270331T145900Z
+DTEND:20270331T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: Serial code pre-sale lottery ends
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/sp/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/sp/
+END:VEVENT
+BEGIN:VEVENT
+UID:677417cd-25bc-4f4e-a670-8b1a0b37f2a1
+DTSTAMP:20261217T122400Z
+DTSTART:20270405T030000Z
+DTEND:20270405T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: Fan club pre-sale lottery starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/fc/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/fc/
+END:VEVENT
+BEGIN:VEVENT
+UID:677417cd-25bc-4f4e-a670-8b1a0b37f2a2
+DTSTAMP:20261217T122400Z
+DTSTART:20270414T145900Z
+DTEND:20270414T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: Fan club pre-sale lottery ends
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/fc/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/fc/
+END:VEVENT
+BEGIN:VEVENT
+UID:d381e0a7-8f87-4d84-89c6-ad4be736bd51
+DTSTAMP:20261217T122411Z
+DTSTART:20270419T030000Z
+DTEND:20270419T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: e+ pre-sale lottery starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/
+END:VEVENT
+BEGIN:VEVENT
+UID:d381e0a7-8f87-4d84-89c6-ad4be736bd52
+DTSTAMP:20261217T122411Z
+DTSTART:20270425T145900Z
+DTEND:20270425T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: e+ pre-sale lottery ends
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/
+END:VEVENT
+BEGIN:VEVENT
+UID:ffa05b3e-10c2-44b2-901b-4e8c992dd871
+DTSTAMP:20261217T122418Z
+DTSTART:20270508T030000Z
+DTEND:20270508T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]ROF-MAO 3rd LIVE - TRI Λll IN: General sale (first come, first served) starts
+DESCRIPTION:Ticket:\nhttps://eplus.jp/rof-mao_3rdlive/\n\nEvent:\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+URL:https://eplus.jp/rof-mao_3rdlive/
 END:VEVENT
 END:VCALENDAR
