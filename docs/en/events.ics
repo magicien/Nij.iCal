@@ -7728,9 +7728,9 @@ URL:https://limista.com/shipping_groups/7746/projects/7745
 END:VEVENT
 BEGIN:VEVENT
 UID:9086da24-65c6-4642-bc0f-2eeb8e47d651
-DTSTAMP:20261125T122821Z
+DTSTAMP:20261220T065845Z
 DTSTART:20261219T090000Z
-DTEND:20261219T110000Z
+DTEND:20261219T120000Z
 TRANSP:TRANSPARENT
 SUMMARY:Nijisanji Girls Idol Festival Iris Stage
 LOCATION:INTEX Osaka
@@ -7880,9 +7880,9 @@ URL:https://trade.tixplus.jp/artists/tour/15801
 END:VEVENT
 BEGIN:VEVENT
 UID:6776406f-1604-499a-9c26-ec5505fe05b5
-DTSTAMP:20261125T122822Z
+DTSTAMP:20261220T065849Z
 DTSTART:20261220T080000Z
-DTEND:20261220T100000Z
+DTEND:20261220T110000Z
 TRANSP:TRANSPARENT
 SUMMARY:Nijisanji Girls Idol Festival Prism Stage
 LOCATION:INTEX Osaka
@@ -7962,8 +7962,112 @@ DESCRIPTION:Ticket:\nhttps://nijisanji.stagecrowd.live/nijigaku2627/\n\nEvent:\n
 URL:https://nijisanji.stagecrowd.live/nijigaku2627/
 END:VEVENT
 BEGIN:VEVENT
+UID:3206553a-aaf4-4431-9857-1ec422c04710
+DTSTAMP:20261223T132709Z
+DTSTART:20270116T003000Z
+DTEND:20270116T094500Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START CEREMONY DAY1
+LOCATION:Sunshine City Exhibition Hall A
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Sunshine City Exhibition Hall A":geo:35.728938,139.720141
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nFirst-round application (from Nov 5, 2026, 12:00 until Dec 4, 2027, 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nSecond-round application (from Dec 10, 2026, 12:00 until Jan 5, 2027, 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/
+END:VEVENT
+BEGIN:VEVENT
+UID:50fbf645-c4df-49c3-ad69-221930261011
+DTSTAMP:20261223T133349Z
+DTSTART:20261105T030000Z
+DTEND:20261105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY1: First-round application starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:50fbf645-c4df-49c3-ad69-221930261012
+DTSTAMP:20261223T133349Z
+DTSTART:20271204T030000Z
+DTEND:20271204T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY1: First-round application ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfa70bd-dd81-47aa-acb7-9890c06aa321
+DTSTAMP:20261223T133319Z
+DTSTART:20261210T030000Z
+DTEND:20261210T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY1: Second-round application starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfa70bd-dd81-47aa-acb7-9890c06aa322
+DTSTAMP:20261223T133319Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY1: Second-round application ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:c5300ecd-64fb-491f-9c35-05bd0f96ae8f
+DTSTAMP:20261223T150031Z
+DTSTART:20270117T003000Z
+DTEND:20270117T101000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START CEREMONY DAY2
+LOCATION:Sunshine City Exhibition Hall A
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Sunshine City Exhibition Hall A":geo:35.728938,139.720141
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nFirst-round application (from Nov 5, 2026, 12:00 until Dec 4, 2027, 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nSecond-round application (from Dec 10, 2026, 12:00 until Jan 5, 2027, 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2718d2e-6518-4138-8dbd-21c5cb825271
+DTSTAMP:20261223T133350Z
+DTSTART:20261105T030000Z
+DTEND:20261105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY2: First-round application starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:e2718d2e-6518-4138-8dbd-21c5cb825272
+DTSTAMP:20261223T133350Z
+DTSTART:20271204T030000Z
+DTEND:20271204T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY2: First-round application ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:dd021768-8822-4210-959a-15d7f64114a1
+DTSTAMP:20261223T133320Z
+DTSTART:20261210T030000Z
+DTEND:20261210T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY2: Second-round application starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:dd021768-8822-4210-959a-15d7f64114a2
+DTSTAMP:20261223T133320Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START CEREMONY DAY2: Second-round application ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
 UID:01af5bde-ef56-46b6-b480-5d72b0a67bb6
-DTSTAMP:20261207T050337Z
+DTSTAMP:20261223T132750Z
 DTSTART:20270123T090000Z
 DTEND:20270123T110000Z
 TRANSP:TRANSPARENT
@@ -7975,7 +8079,7 @@ URL:https://www.nijisanji.jp/events/seitokai_07_daisakusen/
 END:VEVENT
 BEGIN:VEVENT
 UID:2553a545-82cb-4252-8576-d8d4f4c827c1
-DTSTAMP:20261207T052525Z
+DTSTAMP:20261223T133320Z
 DTSTART:20261111T030000Z
 DTEND:20261111T033000Z
 TRANSP:TRANSPARENT
@@ -7985,7 +8089,7 @@ URL:https://eplus.jp/nanajigen-seitokai-close/
 END:VEVENT
 BEGIN:VEVENT
 UID:2553a545-82cb-4252-8576-d8d4f4c827c2
-DTSTAMP:20261207T052525Z
+DTSTAMP:20261223T133320Z
 DTSTART:20261203T145900Z
 DTEND:20261203T152900Z
 TRANSP:TRANSPARENT
@@ -7995,7 +8099,7 @@ URL:https://eplus.jp/nanajigen-seitokai-close/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a2ece3c-6bbe-4eee-9ecd-0aeec1fd0bd1
-DTSTAMP:20261207T052343Z
+DTSTAMP:20261223T133321Z
 DTSTART:20261210T030000Z
 DTEND:20261210T033000Z
 TRANSP:TRANSPARENT
@@ -8005,7 +8109,7 @@ URL:https://eplus.jp/nanajigen-seitokai-fc/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a2ece3c-6bbe-4eee-9ecd-0aeec1fd0bd2
-DTSTAMP:20261207T052343Z
+DTSTAMP:20261223T133321Z
 DTSTART:20261217T145900Z
 DTEND:20261217T152900Z
 TRANSP:TRANSPARENT
@@ -8126,20 +8230,84 @@ DESCRIPTION:Event:\nhttps://www.nijisanji.jp/events/voltaction_evolve/\n\n\n====
 URL:https://www.nijisanji.jp/events/voltaction_evolve/
 END:VEVENT
 BEGIN:VEVENT
+UID:d9395080-9411-47a5-9bde-03481189609f
+DTSTAMP:20261223T133721Z
+DTSTART:20270129T233000Z
+DTEND:20270130T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START TOUR - Hakata
+LOCATION:Fukuoka Fashion Building, Hall A
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Fukuoka Fashion Building, Hall A":geo:33.592323,130.414837
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nApplication Period (Lottery) (from Dec 17, 2026, 12:00 until Jan 5, 2027, 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:df8a8312-c392-419d-acc9-e2d20cee6fc1
+DTSTAMP:20261223T135637Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Hakata: Application Period (Lottery) starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:df8a8312-c392-419d-acc9-e2d20cee6fc2
+DTSTAMP:20261223T135637Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Hakata: Application Period (Lottery) ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:80decd99-71cc-42e3-a766-12d0ece4fe30
+DTSTAMP:20261223T133838Z
+DTSTART:20270205T233000Z
+DTEND:20270206T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START TOUR - Sendai
+LOCATION:TKP Garden City Sendai, Hall 21
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="TKP Garden City Sendai, Hall 21":geo:38.262640,140.881430
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nApplication Period (Lottery) (from Dec 17, 2026, 12:00 until Jan 5, 2027, 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca3727f-ec8f-456c-bbd5-bfe0fee5fba1
+DTSTAMP:20261223T135633Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Sendai: Application Period (Lottery) starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca3727f-ec8f-456c-bbd5-bfe0fee5fba2
+DTSTAMP:20261223T135633Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Sendai: Application Period (Lottery) ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
 UID:b2a5e2f3-c916-4c1e-92c0-955f4d8fac53
-DTSTAMP:20261006T114712Z
+DTSTAMP:20261223T133834Z
 DTSTART:20270206T090000Z
 DTEND:20270206T110000Z
 TRANSP:TRANSPARENT
 SUMMARY:Furen E Lustario 1st LIVE "smilE" ~Delivering Happiness from the Empire~
 LOCATION:Kanadevia Hall
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Kanadevia Hall":geo:35.702869,139.754393
-DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/furen_smilE/\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #フレン_1stライブ\nhttps://x.com/search?q=%E3%83%95%E3%83%AC%E3%83%B3_1st%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Dec 2, 2026, 12:00 until Dec 20, 2026, 23:59)\nhttps://eplus.jp/furen_smile/sp/\n\nGeneral fan club pre-sale lottery (from Dec 25, 2026, 12:00 until Jan 4, 2027, 23:59)\nhttps://eplus.jp/furen_smile/fc/\n\ne+ pre-sale lottery (from Jan 8, 2027, 12:00 until Jan 12, 2027, 23:59)\nhttps://eplus.jp/furen_smile/\n\nGeneral sale (first come, first served) (from Jan 23, 2027, 12:00)\nhttps://eplus.jp/furen_smile/\n\n\n\n==========\n【Furen E Lustario】\nYouTube: https://www.youtube.com/channel/UCuep1JCrMvSxOGgGhBfJuYw\nX: https://x.com/furen_2434\n\n【Hoshikawa Sara】\nYouTube: https://www.youtube.com/channel/UC9V3Y3_uzU5e-usObb6IE1w\nX: https://x.com/Sara_Hoshikawa\n\n【Ibrahim】\nYouTube: https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A\nX: https://x.com/honmono_ibrahim\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/furen_smilE/\n\nOnline Viewing Tickets\n\nMerch page\nhttps://shop.nijisanji.jp/TAG_1300\n\nniconico Live\n\n\nHashtag: #フレン_1stライブ\nhttps://x.com/search?q=%E3%83%95%E3%83%AC%E3%83%B3_1st%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Dec 2, 2026, 12:00 until Dec 20, 2026, 23:59)\nhttps://eplus.jp/furen_smile/sp/\n\nGeneral fan club pre-sale lottery (from Dec 25, 2026, 12:00 until Jan 4, 2027, 23:59)\nhttps://eplus.jp/furen_smile/fc/\n\ne+ pre-sale lottery (from Jan 8, 2027, 12:00 until Jan 12, 2027, 23:59)\nhttps://eplus.jp/furen_smile/\n\nGeneral sale (first come, first served) (from Jan 23, 2027, 12:00)\nhttps://eplus.jp/furen_smile/\n\n\n\n==========\n【Furen E Lustario】\nYouTube: https://www.youtube.com/channel/UCuep1JCrMvSxOGgGhBfJuYw\nX: https://x.com/furen_2434\n\n【Hoshikawa Sara】\nYouTube: https://www.youtube.com/channel/UC9V3Y3_uzU5e-usObb6IE1w\nX: https://x.com/Sara_Hoshikawa\n\n【Ibrahim】\nYouTube: https://www.youtube.com/channel/UCmZ1Rbthn-6Jm_qOGjYsh5A\nX: https://x.com/honmono_ibrahim\n\n
 URL:https://www.nijisanji.jp/events/furen_smilE/
 END:VEVENT
 BEGIN:VEVENT
 UID:c46d479a-6e63-4806-93f5-2d04ba242d81
-DTSTAMP:20260928T120749Z
+DTSTAMP:20261223T135606Z
 DTSTART:20261202T030000Z
 DTEND:20261202T033000Z
 TRANSP:TRANSPARENT
@@ -8149,7 +8317,7 @@ URL:https://eplus.jp/furen_smile/sp/
 END:VEVENT
 BEGIN:VEVENT
 UID:c46d479a-6e63-4806-93f5-2d04ba242d82
-DTSTAMP:20260928T120749Z
+DTSTAMP:20261223T135606Z
 DTSTART:20261220T145900Z
 DTEND:20261220T152900Z
 TRANSP:TRANSPARENT
@@ -8159,7 +8327,7 @@ URL:https://eplus.jp/furen_smile/sp/
 END:VEVENT
 BEGIN:VEVENT
 UID:6dcb88bc-4779-40de-a43b-0b876d157fe1
-DTSTAMP:20260820T142922Z
+DTSTAMP:20261223T135607Z
 DTSTART:20261225T030000Z
 DTEND:20261225T033000Z
 TRANSP:TRANSPARENT
@@ -8169,7 +8337,7 @@ URL:https://eplus.jp/furen_smile/fc/
 END:VEVENT
 BEGIN:VEVENT
 UID:6dcb88bc-4779-40de-a43b-0b876d157fe2
-DTSTAMP:20260820T142922Z
+DTSTAMP:20261223T135607Z
 DTSTART:20270104T145900Z
 DTEND:20270104T152900Z
 TRANSP:TRANSPARENT
@@ -8209,14 +8377,14 @@ URL:https://eplus.jp/furen_smile/
 END:VEVENT
 BEGIN:VEVENT
 UID:3dcfbaa2-5f5f-4fcb-b19f-8db4a3fdc343
-DTSTAMP:20260905T121647Z
+DTSTAMP:20261217T123143Z
 DTSTART:20270207T090000Z
 DTEND:20270207T110000Z
 TRANSP:TRANSPARENT
 SUMMARY:Hoshikawa Sara 2nd Live “Hoshikuzu Shining Day”
 LOCATION:Kanadevia Hall
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Kanadevia Hall":geo:35.702869,139.754393
-DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/hoshikuzu_shiningday_2nd/\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #星川サラ_2ndライブ\nhttps://x.com/search?q=%E6%98%9F%E5%B7%9D%E3%82%B5%E3%83%A9_2nd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Nov 25, 2026, 12:00 until Dec 16, 2026, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/sp/\n\nFan club pre-sale lottery (from Dec 18, 2026, 12:00 until Dec 27, 2026, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/fc/\n\nFan club pre-sale lottery (from Jan 8, 2027, 12:00 until Jan 12, 2027, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/\n\nGeneral sale (first come, first served) (from Jan 23, 2027, 13:00)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/\n\n\n\n==========\n【Hoshikawa Sara】\nYouTube: https://www.youtube.com/channel/UC9V3Y3_uzU5e-usObb6IE1w\nX: https://x.com/Sara_Hoshikawa\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/hoshikuzu_shiningday_2nd/\n\nOnline Viewing Tickets\n\nMerch page\nhttps://shop.nijisanji.jp/TAG_1317\n\nniconico Live\n\n\nHashtag: #星川サラ_2ndライブ\nhttps://x.com/search?q=%E6%98%9F%E5%B7%9D%E3%82%B5%E3%83%A9_2nd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Nov 25, 2026, 12:00 until Dec 16, 2026, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/sp/\n\nFan club pre-sale lottery (from Dec 18, 2026, 12:00 until Dec 27, 2026, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/fc/\n\nFan club pre-sale lottery (from Jan 8, 2027, 12:00 until Jan 12, 2027, 23:59)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/\n\nGeneral sale (first come, first served) (from Jan 23, 2027, 13:00)\nhttps://eplus.jp/hoshikuzu_shiningday_2nd/\n\n\n\n==========\n【Hoshikawa Sara】\nYouTube: https://www.youtube.com/channel/UC9V3Y3_uzU5e-usObb6IE1w\nX: https://x.com/Sara_Hoshikawa\n\n
 URL:https://www.nijisanji.jp/events/hoshikuzu_shiningday_2nd/
 END:VEVENT
 BEGIN:VEVENT
@@ -8352,8 +8520,39 @@ DESCRIPTION:Ticket:\nhttps://www.animate-onlineshop.jp/contents/fair_event/detai
 URL:https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=116088
 END:VEVENT
 BEGIN:VEVENT
+UID:403ddab8-8cd3-464e-a501-75b943339d7a
+DTSTAMP:20261223T134059Z
+DTSTART:20270214T003000Z
+DTEND:20270214T110000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START TOUR - Hamamatsu
+LOCATION:Act City Hamamatsu, Block 2
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nApplication Period (Lottery) (from Dec 17, 2026, 12:00 until Jan 5, 2027, 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:063beeef-6e7a-446c-b3c3-7117801ed011
+DTSTAMP:20261223T135650Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Hamamatsu: Application Period (Lottery) starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:063beeef-6e7a-446c-b3c3-7117801ed012
+DTSTAMP:20261223T135650Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Hamamatsu: Application Period (Lottery) ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
 UID:ec47c672-0c3b-4f2b-bd55-6b982e0bc88c
-DTSTAMP:20260915T172257Z
+DTSTAMP:20261223T133847Z
 DTSTART:20270220T030000Z
 DTEND:20270220T040000Z
 TRANSP:TRANSPARENT
@@ -8383,8 +8582,40 @@ DESCRIPTION:Ticket:\nhttps://tower.jp/article/feature_item/2026/07/13/0702\n\nEv
 URL:https://tower.jp/article/feature_item/2026/07/13/0702
 END:VEVENT
 BEGIN:VEVENT
+UID:d4736dcb-036d-488b-acbe-e15fb644accd
+DTSTAMP:20261223T125333Z
+DTSTART:20270221T010000Z
+DTEND:20270221T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st
+LOCATION:Makuhari Messe Exhibition Halls 1
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Makuhari Messe Exhibition Halls 1":geo:35.647009,140.034142
+DESCRIPTION:Event page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nEntry Period (Lottery) (from Jan 7, 2027, 12:00 until Jan 24, 2027, 23:59)\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a063676-6d38-4d8c-b933-9eb1d96e4e11
+DTSTAMP:20261223T130544Z
+DTSTART:20270107T030000Z
+DTEND:20270107T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st: Entry Period (Lottery) starts
+DESCRIPTION:Event:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a063676-6d38-4d8c-b933-9eb1d96e4e12
+DTSTAMP:20261223T130544Z
+DTSTART:20270124T145900Z
+DTEND:20270124T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st: Entry Period (Lottery) ends
+DESCRIPTION:Event:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
 UID:848e99ad-5d95-4805-a02c-6598ed89c7f5
-DTSTAMP:20260915T172318Z
+DTSTAMP:20261223T123844Z
 DTSTART:20270227T030000Z
 DTEND:20270227T040000Z
 TRANSP:TRANSPARENT
@@ -8395,7 +8626,7 @@ URL:https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=115945
 END:VEVENT
 BEGIN:VEVENT
 UID:2f003cd7-21f0-4ec8-9a09-11b5b8942e01
-DTSTAMP:20260915T173755Z
+DTSTAMP:20261223T130545Z
 DTSTART:20260713T150000Z
 DTEND:20260713T153000Z
 TRANSP:TRANSPARENT
@@ -8405,7 +8636,7 @@ URL:https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=115945
 END:VEVENT
 BEGIN:VEVENT
 UID:2f003cd7-21f0-4ec8-9a09-11b5b8942e02
-DTSTAMP:20260915T173755Z
+DTSTAMP:20261223T130545Z
 DTSTART:20261220T145900Z
 DTEND:20261220T152900Z
 TRANSP:TRANSPARENT
@@ -8414,20 +8645,52 @@ DESCRIPTION:Ticket:\nhttps://www.animate-onlineshop.jp/contents/fair_event/detai
 URL:https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=115945
 END:VEVENT
 BEGIN:VEVENT
+UID:ac96c346-4c53-463e-8f8a-8ec2fdaba38f
+DTSTAMP:20261223T134125Z
+DTSTART:20270227T233000Z
+DTEND:20270228T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START TOUR - Osaka
+LOCATION:Herbis Hall
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Herbis Hall":geo:34.698132,135.492053
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nApplication Period (Lottery) (from Jan 5, 2027, 12:00 until Jan 28, 2027, 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1fd17c-d2f7-49d0-a056-1365af59bf01
+DTSTAMP:20261223T135733Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Osaka: Application Period (Lottery) starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1fd17c-d2f7-49d0-a056-1365af59bf02
+DTSTAMP:20261223T135733Z
+DTSTART:20270128T030000Z
+DTEND:20270128T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Osaka: Application Period (Lottery) ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
 UID:e56d1d9f-dd80-41df-bb2a-53808f061a1e
-DTSTAMP:20260927T121153Z
+DTSTAMP:20261223T134021Z
 DTSTART:20270303T090000Z
 DTEND:20270303T110000Z
 TRANSP:TRANSPARENT
 SUMMARY:Fuwa Minato 2nd LIVE “VORTEX”
 LOCATION:Nippon Budokan
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Nippon Budokan":geo:35.693361,139.749822
-DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/fuwa_VORTEX/\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #不破湊_2ndLIVE\nhttps://x.com/search?q=%E4%B8%8D%E7%A0%B4%E6%B9%8A_2ndLIVE\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Dec 9, 2026, 12:00 until Jan 11, 2027, 23:59)\nhttps://eplus.jp/fuwaminato-serial/\n\nFan club pre-sale lottery (from Jan 19, 2027, 12:00 until Jan 26, 2027, 23:59)\nhttps://eplus.jp/fuwaminato-fc/\n\ne+ pre-sale lottery (from Feb 3, 2027, 12:00 until Feb 7, 2027, 23:59)\nhttps://eplus.jp/fuwaminato/\n\nGeneral sale (first come, first served) (from Feb 20, 2027, 12:00)\nhttps://eplus.jp/fuwaminato/\n\n\n\n==========\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/fuwa_VORTEX/\n\nOnline Viewing Tickets\n\nMerch page\nhttps://shop.nijisanji.jp/TAG_1027\n\nniconico Live\n\n\nHashtag: #不破湊_2ndLIVE\nhttps://x.com/search?q=%E4%B8%8D%E7%A0%B4%E6%B9%8A_2ndLIVE\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Dec 9, 2026, 12:00 until Jan 11, 2027, 23:59)\nhttps://eplus.jp/fuwaminato-serial/\n\nFan club pre-sale lottery (from Jan 19, 2027, 12:00 until Jan 26, 2027, 23:59)\nhttps://eplus.jp/fuwaminato-fc/\n\ne+ pre-sale lottery (from Feb 3, 2027, 12:00 until Feb 7, 2027, 23:59)\nhttps://eplus.jp/fuwaminato/\n\nGeneral sale (first come, first served) (from Feb 20, 2027, 12:00)\nhttps://eplus.jp/fuwaminato/\n\n\n\n==========\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n
 URL:https://www.nijisanji.jp/events/fuwa_VORTEX/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec072773-efc3-4406-a666-46e29d6717f1
-DTSTAMP:20260831T130503Z
+DTSTAMP:20261223T130307Z
 DTSTART:20261209T030000Z
 DTEND:20261209T033000Z
 TRANSP:TRANSPARENT
@@ -8437,7 +8700,7 @@ URL:https://eplus.jp/fuwaminato-serial/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec072773-efc3-4406-a666-46e29d6717f2
-DTSTAMP:20260831T130503Z
+DTSTAMP:20261223T130307Z
 DTSTART:20270111T145900Z
 DTEND:20270111T152900Z
 TRANSP:TRANSPARENT
@@ -8496,8 +8759,40 @@ DESCRIPTION:Ticket:\nhttps://eplus.jp/fuwaminato/\n\nEvent:\nhttps://www.nijisan
 URL:https://eplus.jp/fuwaminato/
 END:VEVENT
 BEGIN:VEVENT
+UID:f73bbf98-66e9-4563-b61b-b2466045f9df
+DTSTAMP:20261223T134217Z
+DTSTART:20270305T233000Z
+DTEND:20270306T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game START TOUR - Sapporo
+LOCATION:Sapporo Convention Center, Main Hall
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="Sapporo Convention Center, Main Hall":geo:43.056997,141.388722
+DESCRIPTION:Event Page\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nTicket Info:\n\nApplication Period (Lottery) (from Jan 5, 2027, 12:00 until Jan 28, 2027, 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:832f46a4-4202-45cd-b9e0-36e07e6b60b1
+DTSTAMP:20261223T135736Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Sapporo: Application Period (Lottery) starts
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:832f46a4-4202-45cd-b9e0-36e07e6b60b2
+DTSTAMP:20261223T135736Z
+DTSTART:20270128T030000Z
+DTEND:20270128T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[Ticket]NIJISANJI 7 Colors Card Game START TOUR - Sapporo: Application Period (Lottery) ends
+DESCRIPTION:Ticket:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nEvent:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
 UID:101ede77-6a49-4088-bafb-026a74e143b8
-DTSTAMP:20260921T072634Z
+DTSTAMP:20261223T134134Z
 DTSTART:20270402T100000Z
 DTEND:20270402T110000Z
 TRANSP:TRANSPARENT
@@ -8640,8 +8935,19 @@ DESCRIPTION:Ticket:\nhttps://eplus.jp/inuitoko/\n\nEvent:\nhttps://www.nijisanji
 URL:https://eplus.jp/inuitoko/
 END:VEVENT
 BEGIN:VEVENT
+UID:f24b6ad7-6978-4553-9fb2-6d8a0a041b9c
+DTSTAMP:20261223T125345Z
+DTSTART:20270425T010000Z
+DTEND:20270425T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game GRAND PRIX 2027 2nd
+LOCATION:KYOTO PULSE PLAZA
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="KYOTO PULSE PLAZA":geo:34.947505,135.749999
+DESCRIPTION:Event page\n\nHashtag: #にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\n【Nijisanji】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+END:VEVENT
+BEGIN:VEVENT
 UID:db116444-e60f-42f3-aa78-3e0632988dd7
-DTSTAMP:20261217T122050Z
+DTSTAMP:20261223T124215Z
 DTSTART:20270429T030000Z
 DTEND:20270429T040000Z
 TRANSP:TRANSPARENT
@@ -8754,14 +9060,14 @@ URL:https://eplus.jp/chronoir_2ndlive/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c6e0413-7dba-4a4b-88de-f5774ce4155d
-DTSTAMP:20261217T122020Z
+DTSTAMP:20261217T122934Z
 DTSTART:20270516T090000Z
 DTEND:20270516T110000Z
 TRANSP:TRANSPARENT
 SUMMARY:ROF-MAO 3rd LIVE - TRI Λll IN
 LOCATION:GMO ARENA saitama
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="GMO ARENA saitama":geo:35.894874,139.630854
-DESCRIPTION:Special Site\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #ROFMAO_3rdライブ\nhttps://x.com/search?q=ROFMAO_3rd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Mar 17, 2027, 12:00 until Mar 31, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/sp/\n\nFan club pre-sale lottery (from Apr 5, 2027, 12:00 until Apr 14, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/fc/\n\ne+ pre-sale lottery (from Apr 19, 2027, 12:00 until Apr 25, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/\n\nGeneral sale (first come, first served) (from May 8, 2027, 12:00)\nhttps://eplus.jp/rof-mao_3rdlive/\n\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
+DESCRIPTION:Special Site\nhttps://www.nijisanji.jp/events/rof-mao_3rdlive/\n\nOnline Viewing Tickets\n\nMerch page\n\nniconico Live\n\n\nHashtag: #ROFMAO_3rdライブ\nhttps://x.com/search?q=ROFMAO_3rd%E3%83%A9%E3%82%A4%E3%83%96\n\n==========\nTicket Info:\n\nSerial code pre-sale lottery (from Mar 17, 2027, 12:00 until Mar 31, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/sp/\n\nFan club pre-sale lottery (from Apr 5, 2027, 12:00 until Apr 14, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/fc/\n\ne+ pre-sale lottery (from Apr 19, 2027, 12:00 until Apr 25, 2027, 23:59)\nhttps://eplus.jp/rof-mao_3rdlive/\n\nGeneral sale (first come, first served) (from May 8, 2027, 12:00)\nhttps://eplus.jp/rof-mao_3rdlive/\n\n\n\n==========\n【Kagami Hayato】\nYouTube: https://www.youtube.com/channel/UCmovZ2th3Sqpd00F5RdeigQ\nX: https://x.com/H_KAGAMI2434\n\n【Fuwa Minato】\nYouTube: https://www.youtube.com/channel/UC6wvdADTJ88OfIbJYIpAaDA\nX: https://x.com/Fuwa_Minato\n\n【Kaida Haru】\nYouTube: https://www.youtube.com/channel/UCo2N7C-Z91waaR6lF3LL_jw\nX: https://x.com/Kaida_Haru\n\n
 URL:https://www.nijisanji.jp/events/rof-mao_3rdlive/
 END:VEVENT
 BEGIN:VEVENT

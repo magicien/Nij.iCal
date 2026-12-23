@@ -767,6 +767,312 @@ DESCRIPTION:チケット:\nhttps://nijisanji.stagecrowd.live/nijigaku2627/\n\n�
 URL:https://nijisanji.stagecrowd.live/nijigaku2627/
 END:VEVENT
 BEGIN:VEVENT
+UID:3206553a-aaf4-4431-9857-1ec422c04710
+DTSTAMP:20261223T132709Z
+DTSTART:20270116T003000Z
+DTEND:20270116T094500Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートセレモニー DAY1 遊び方教室
+LOCATION:サンシャインシティ 展示ホールA
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="サンシャインシティ 展示ホールA":geo:35.728938,139.720141
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n1次受付（抽選） (2026/11/5 12:00〜2027/12/4 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n2次受付（抽選） (2026/12/10 12:00〜2027/1/5 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/
+END:VEVENT
+BEGIN:VEVENT
+UID:50fbf645-c4df-49c3-ad69-221930261011
+DTSTAMP:20261223T133349Z
+DTSTART:20261105T030000Z
+DTEND:20261105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY1 遊び方教室: 1次受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:50fbf645-c4df-49c3-ad69-221930261012
+DTSTAMP:20261223T133349Z
+DTSTART:20271204T030000Z
+DTEND:20271204T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY1 遊び方教室: 1次受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfa70bd-dd81-47aa-acb7-9890c06aa321
+DTSTAMP:20261223T133319Z
+DTSTART:20261210T030000Z
+DTEND:20261210T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY1 遊び方教室: 2次受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfa70bd-dd81-47aa-acb7-9890c06aa322
+DTSTAMP:20261223T133319Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY1 遊び方教室: 2次受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:c5300ecd-64fb-491f-9c35-05bd0f96ae8f
+DTSTAMP:20261223T150031Z
+DTSTART:20270117T003000Z
+DTEND:20270117T101000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートセレモニー DAY2 対戦イベント
+LOCATION:サンシャインシティ 展示ホールA
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="サンシャインシティ 展示ホールA":geo:35.728938,139.720141
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n1次受付（抽選） (2026/11/5 12:00〜2027/12/4 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n2次受付（抽選） (2026/12/10 12:00〜2027/1/5 12:00)\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2718d2e-6518-4138-8dbd-21c5cb825271
+DTSTAMP:20261223T133350Z
+DTSTART:20261105T030000Z
+DTEND:20261105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY2 対戦イベント: 1次受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:e2718d2e-6518-4138-8dbd-21c5cb825272
+DTSTAMP:20261223T133350Z
+DTSTART:20271204T030000Z
+DTEND:20271204T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY2 対戦イベント: 1次受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:dd021768-8822-4210-959a-15d7f64114a1
+DTSTAMP:20261223T133320Z
+DTSTART:20261210T030000Z
+DTEND:20261210T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY2 対戦イベント: 2次受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:dd021768-8822-4210-959a-15d7f64114a2
+DTSTAMP:20261223T133320Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートセレモニー DAY2 対戦イベント: 2次受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/yO2P7GrqO8\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121001/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/yO2P7GrqO8
+END:VEVENT
+BEGIN:VEVENT
+UID:d9395080-9411-47a5-9bde-03481189609f
+DTSTAMP:20261223T133721Z
+DTSTART:20270129T233000Z
+DTEND:20270130T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートツアー 博多
+LOCATION:福岡ファッションビル Aホール
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="福岡ファッションビル Aホール":geo:33.592323,130.414837
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n申込受付（抽選） (2026/12/17 12:00〜2027/1/5 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:df8a8312-c392-419d-acc9-e2d20cee6fc1
+DTSTAMP:20261223T135637Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 博多: 申込受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:df8a8312-c392-419d-acc9-e2d20cee6fc2
+DTSTAMP:20261223T135637Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 博多: 申込受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:80decd99-71cc-42e3-a766-12d0ece4fe30
+DTSTAMP:20261223T133838Z
+DTSTART:20270205T233000Z
+DTEND:20270206T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートツアー 仙台
+LOCATION:TKPガーデンシティ仙台 ホール21
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="TKPガーデンシティ仙台 ホール21":geo:38.262640,140.881430
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n申込受付（抽選） (2026/12/17 12:00〜2027/1/5 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca3727f-ec8f-456c-bbd5-bfe0fee5fba1
+DTSTAMP:20261223T135633Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 仙台: 申込受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca3727f-ec8f-456c-bbd5-bfe0fee5fba2
+DTSTAMP:20261223T135633Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 仙台: 申込受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:403ddab8-8cd3-464e-a501-75b943339d7a
+DTSTAMP:20261223T134059Z
+DTSTART:20270214T003000Z
+DTEND:20270214T110000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートツアー 浜松
+LOCATION:アクトシティ浜松 第２ブロック
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n申込受付（抽選） (2026/12/17 12:00〜2027/1/5 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:063beeef-6e7a-446c-b3c3-7117801ed011
+DTSTAMP:20261223T135650Z
+DTSTART:20261217T030000Z
+DTEND:20261217T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 浜松: 申込受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:063beeef-6e7a-446c-b3c3-7117801ed012
+DTSTAMP:20261223T135650Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 浜松: 申込受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:d4736dcb-036d-488b-acbe-e15fb644accd
+DTSTAMP:20261223T125333Z
+DTSTART:20270221T010000Z
+DTEND:20270221T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st
+LOCATION:幕張メッセ 国際展示場 展示ホール1
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="幕張メッセ 国際展示場 展示ホール1":geo:35.647009,140.034142
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\nエントリー受付（抽選） (2027/1/7 12:00〜2027/1/24 23:59)\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a063676-6d38-4d8c-b933-9eb1d96e4e11
+DTSTAMP:20261223T130544Z
+DTSTART:20270107T030000Z
+DTEND:20270107T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st: エントリー受付（抽選） 開始
+DESCRIPTION:イベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a063676-6d38-4d8c-b933-9eb1d96e4e12
+DTSTAMP:20261223T130544Z
+DTSTART:20270124T145900Z
+DTEND:20270124T152900Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]NIJISANJI 7 Colors Card Game GRAND PRIX 2027 1st: エントリー受付（抽選） 終了
+DESCRIPTION:イベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26122301/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac96c346-4c53-463e-8f8a-8ec2fdaba38f
+DTSTAMP:20261223T134125Z
+DTSTART:20270227T233000Z
+DTEND:20270228T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートツアー 大阪
+LOCATION:ハービスホール
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="ハービスホール":geo:34.698132,135.492053
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n申込受付（抽選） (2027/1/5 12:00〜2027/1/28 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1fd17c-d2f7-49d0-a056-1365af59bf01
+DTSTAMP:20261223T135733Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 大阪: 申込受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:1c1fd17c-d2f7-49d0-a056-1365af59bf02
+DTSTAMP:20261223T135733Z
+DTSTART:20270128T030000Z
+DTEND:20270128T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 大阪: 申込受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:f73bbf98-66e9-4563-b61b-b2466045f9df
+DTSTAMP:20261223T134217Z
+DTSTART:20270305T233000Z
+DTEND:20270306T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:にじななスタートツアー 札幌
+LOCATION:札幌コンベンションセンター 大ホール
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="札幌コンベンションセンター 大ホール":geo:43.056997,141.388722
+DESCRIPTION:イベントページ\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\nチケット情報：\n\n申込受付（抽選） (2027/1/5 12:00〜2027/1/28 12:00)\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/
+END:VEVENT
+BEGIN:VEVENT
+UID:832f46a4-4202-45cd-b9e0-36e07e6b60b1
+DTSTAMP:20261223T135736Z
+DTSTART:20270105T030000Z
+DTEND:20270105T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 札幌: 申込受付（抽選） 開始
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:832f46a4-4202-45cd-b9e0-36e07e6b60b2
+DTSTAMP:20261223T135736Z
+DTSTART:20270128T030000Z
+DTEND:20270128T033000Z
+TRANSP:TRANSPARENT
+SUMMARY:[チケット]にじななスタートツアー 札幌: 申込受付（抽選） 終了
+DESCRIPTION:チケット:\nhttps://cloud-pass.jp/project/htXSDSsX3q\n\nイベント:\nhttps://www.takaratomy.co.jp/products/nijisanji-7colors/events/e26121002/\n\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+URL:https://cloud-pass.jp/project/htXSDSsX3q
+END:VEVENT
+BEGIN:VEVENT
+UID:f24b6ad7-6978-4553-9fb2-6d8a0a041b9c
+DTSTAMP:20261223T125345Z
+DTSTART:20270425T010000Z
+DTEND:20270425T100000Z
+TRANSP:TRANSPARENT
+SUMMARY:NIJISANJI 7 Colors Card Game GRAND PRIX 2027 2nd
+LOCATION:京都パルスプラザ
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-TITLE="京都パルスプラザ":geo:34.947505,135.749999
+DESCRIPTION:イベントページ\n\nハッシュタグ：#にじなな\nhttps://x.com/search?q=%E3%81%AB%E3%81%98%E3%81%AA%E3%81%AA\n\n==========\n【にじさんじ】\nYouTube: https://www.youtube.com/channel/UCX7YkU9nEeaoZbkVLVajcMg\nX: https://x.com/nijisanji_app\n\n
+END:VEVENT
+BEGIN:VEVENT
 UID:5774b5f5-6745-496d-8f25-1b3077012023
 DTSTAMP:20250316T050428Z
 DTSTART;VALUE=DATE:20231206
